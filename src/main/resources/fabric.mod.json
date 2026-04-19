@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "gombal",
+  "version": "1.7",
+  "icon": "icon.png",
+  "name": "Gombal",
+  "description": "Player Assistance Mod",
+  "authors": [],
+  "license": "GNU General Public License v3.0",
+  "accessWidener": "gombal.accesswidener",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "thunder.hack.ThunderHack"
+    ]
+  },
+  "contact": {
+    "sources": "https://github.com/Pan4ur/gombal-recode",
+    "homepage": "https://gombal-site.vercel.app",
+    "issues": "https://github.com/Pan4ur/gombal-recode/issues"
+  },
+  "mixins": [
+    "gombal.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  },
+  "suggests": {
+    "sodium": "*",
+    "exordium": "*",
+    "starlight": "*",
+    "ias": "*",
+    "viafabricplus": "*"
+  },
+  "custom": {
+    "loom:injected_interfaces": {
+      "net/minecraft/entity/Entity": ["thunder/hack/utility/interfaces/IEntityPos"]
+    }
+  }
+}
